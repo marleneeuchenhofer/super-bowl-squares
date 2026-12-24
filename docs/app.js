@@ -130,6 +130,7 @@
   async function load() {
     const mine = ++seq, r = await api({ action: 'board' });
     if (mine !== seq) return;                       // a newer answer, such as a claim, has arrived
+    $('loading').hidden = true;
     if (r.ok) { gateError = null; store.set('password', password); store.set('password-at', Date.now()); if (!$('submit').disabled) setBoard(r.board); }
     else if (board && r.error !== 'password') { $('stale').textContent = t().stale; return; }
     else { board = null; picked.clear(); if (r.error === 'password') { password = ''; store.drop('password'); } $('app').hidden = true; $('gate').hidden = false; gateError = r.error; if ($('dialog').open) $('dialog').close(); }
@@ -206,5 +207,6 @@
   document.addEventListener('visibilitychange', () => { touch(); if (board && !document.hidden && !$('submit').disabled) load(); });
 
   showTab('board'); render();
-  if (password) load();
+  // With a remembered password, check it quietly instead of flashing the password box.
+  if (password) { $('gate').hidden = true; $('loading').hidden = false; load(); }
 })();

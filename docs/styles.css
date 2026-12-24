@@ -32,7 +32,7 @@ h1 { font-size: clamp(2.9rem, 7vw, 5rem); font-weight: 900; line-height: .95; le
 .lead { margin-top: .6rem; max-width: 75ch; font-size: 1.075rem; }
 
 .card { background: var(--card); border-radius: 20px; padding: clamp(1.1rem, 4vw, 2rem); box-shadow: 0 12px 32px #0b312720; }
-.gate { max-width: 34rem; margin-top: 1.5rem; } .gate label { font-weight: 700; display: block; margin-bottom: .6rem; }
+.gate { max-width: 34rem; margin-top: 1.5rem; } .loading { margin-top: 1.5rem; } .gate label { font-weight: 700; display: block; margin-bottom: .6rem; }
 .gate .row { display: flex; gap: .6rem; flex-wrap: wrap; } .gate input { flex: 1 1 12rem; } .gate .error { margin-top: .6rem; }
 input, select { width: 100%; min-height: 46px; padding: .5rem .75rem; border: 1px solid #8da39b; border-radius: 10px; background: #fff; }
 .primary, .button { background: var(--mint); color: var(--deep); font-weight: 700; padding: .65rem 1.3rem; border-radius: 99px; text-decoration: none; min-height: 46px; display: inline-flex; align-items: center; }

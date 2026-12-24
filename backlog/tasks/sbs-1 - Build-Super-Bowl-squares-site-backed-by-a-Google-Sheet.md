@@ -5,9 +5,9 @@ status: In Progress
 assignee:
   - '@claude'
 created_date: '2026-12-21T12:10:29Z'
-updated_date: '2026-12-24T14:26:45Z'
+updated_date: '2026-12-24T14:38:20Z'
 field_updated_at:
-  content: '2026-12-24T14:26:45.854Z'
+  content: '2026-12-24T14:38:20.715Z'
 due_date: '2027-02-13'
 labels: []
 dependencies: []
@@ -93,4 +93,6 @@ Layout: title and short blurb on top, board left, info boxes, fundraiser and pho
 Live: config.js points at the deployed Apps Script; it answers and refuses a wrong password (curl and Firefox). Real claim, email and Paid tick are still untested. Pages moved to docs/en/ and docs/de/ (decision-11); password remembered 15 minutes (decision-15). Checked in Firefox: redirect, switching, reload, 14 vs 16 minutes, wrong password.
 
 Live test passed (user, 2026-12-24): claim from the site, confirmation email, Responses row and Paid tick updating the board.
+
+Online 2026-12-24 at https://marleneeuchenhofer.github.io/super-bowl-squares/ (repo public on the free plan, Pages from main /docs). All files load, noindex served, live site reaches the Sheet (wrong password refused in Firefox).
 <!-- SECTION:NOTES:END -->

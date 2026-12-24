@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Super Bowl Squares for TargetCancer Foundation</title>
+<script>
+  // Send visitors to /en/ or /de/: their last choice, else their browser language.
+  var l; try { l = localStorage.getItem('squares-lang'); } catch (e) {}
+  if (l !== 'de' && l !== 'en') l = /^de/i.test(navigator.language || '') ? 'de' : 'en';
+  location.replace(l + '/' + location.search + location.hash);
+</script>
+</head>
+<body>
+<p><a href="en/">English</a> · <a href="de/">Deutsch</a></p>
+</body>
+</html>

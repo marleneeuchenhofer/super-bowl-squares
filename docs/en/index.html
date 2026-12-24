@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- en/index.html and de/index.html are the same page; only lang differs (dev/test.js checks). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b3127">
+<title>Super Bowl Squares for TargetCancer Foundation</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23157a58' d='M1 1h6v6H1zM9 9h6v6H9z'/%3E%3Cpath fill='%238fe3d0' d='M9 1h6v6H9zM1 9h6v6H1z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <span class="brand">Marlene × TargetCancer Foundation</span>
+      <div class="lang" role="group" aria-label="Language / Sprache">
+        <a href="../en/" hreflang="en" data-lang="en">EN</a><a href="../de/" hreflang="de" data-lang="de">DE</a>
+      </div>
+    </div>
+
+    <h1>Super Bowl Squares <button type="button" id="football" class="football">🏈</button></h1>
+    <p class="lead" data-t="lead"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <form id="gate" class="card gate">
+    <label for="password" data-t="passwordLabel"></label>
+    <div class="row">
+      <input id="password" type="password" autocomplete="current-password" required>
+      <button class="primary" data-t="enter"></button>
+    </div>
+    <p id="gateMsg" class="error" role="alert"></p>
+  </form>
+
+  <div id="app" class="layout" hidden>
+    <div class="left">
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-board" aria-controls="panel-board" data-t="tabBoard"></button>
+      <button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-t="tabHow"></button>
+    </nav>
+
+    <section id="panel-board" role="tabpanel" aria-labelledby="tab-board">
+      <p id="status" class="status"></p>
+      <div class="teams"><span class="colteam" id="colTeam"></span></div>
+      <div class="boardrow"><span class="rowteam"><b id="rowTeam"></b></span><div id="grid" class="grid"></div></div>
+      <p id="detail" class="detail" aria-live="polite"></p>
+      <ul class="legend"><li class="open" data-t="open"></li><li class="reserved" data-t="reserved"></li><li class="paid" data-t="paid"></li></ul>
+      <div id="quarters" class="quarters"></div>
+      <p id="stale" class="error" role="status"></p>
+    </section>
+
+    <section id="panel-how" class="how" role="tabpanel" aria-labelledby="tab-how" hidden></section>
+    </div>
+    <aside class="side">
+      <dl class="facts" id="facts"></dl>
+    <section class="card fund">
+      <div class="fundhead">
+        <div><span class="muted" data-t="raised"></span><p class="amount"><strong id="raised"></strong> <span id="goal" class="muted"></span></p></div>
+      </div>
+      <div class="bar"><i id="fundBar"></i></div>
+      <p class="fundnote" data-t="fundNote"></p>
+        <a class="button" target="_blank" rel="noopener" href="https://www.givengain.com/project/marlene-raising-funds-for-targetcancer-foundation-132108" data-t="fundLink"></a>
+    </section>
+      <!-- Shows up on its own once docs/photo.jpg exists. -->
+      <img id="photo" class="photo" src="../photo.jpg" width="856" height="906" alt="Marlene running a race in a pickle costume, holding a cartoon football, surrounded by cartoon football players" hidden>
+    </aside>
+  </div>
+</main>
+
+<div id="pick" class="pick" hidden>
+  <div class="wrap"><p id="pickText"></p><button type="button" id="clear" class="quiet" data-t="clear"></button><button type="button" id="claim" class="primary" data-t="claim"></button></div>
+</div>
+
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <form id="form">
+    <h2 id="dialogTitle" data-t="formTitle"></h2>
+    <p id="formSquares" class="chosen"></p>
+    <div class="two">
+      <label><span data-t="first"></span><input name="first" autocomplete="given-name" maxlength="40" required></label>
+      <label><span data-t="last"></span><input name="last" autocomplete="family-name" maxlength="40" required></label>
+    </div>
+    <label><span data-t="email"></span><input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+    <label><span data-t="phone"></span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+    <div class="two">
+      <label><span data-t="method"></span><select name="method" required>
+        <option>Venmo</option><option>Zelle</option><option>PayPal</option><option value="Cash" data-t="cash"></option><option value="Bank transfer" data-t="bank"></option>
+      </select></label>
+      <label><span data-t="currency"></span><select name="currency" required></select></label>
+    </div>
+    <p class="muted small" data-t="privacy"></p>
+    <p id="formMsg" class="error" role="alert"></p>
+    <div class="actions"><button type="button" class="quiet" data-close data-t="cancel"></button><button class="primary" id="submit"></button></div>
+  </form>
+  <div id="done" hidden>
+    <h2 data-t="doneTitle"></h2>
+    <p id="doneText"></p>
+    <div class="actions"><button type="button" class="primary" data-close data-t="ok"></button></div>
+  </div>
+</dialog>
+
+<script src="../config.js"></script>
+<script src="../text.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

@@ -20,6 +20,8 @@
   const t = () => window.TEXT[lang];
   const fill = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
   const money = (n, cur) => new Intl.NumberFormat(lang === 'de' ? 'de-DE' : 'en-US', { style: 'currency', currency: cur, minimumFractionDigits: n % 1 ? 2 : 0 }).format(n);
+  // Column team is Team 1 (top), row team is Team 2 (left); German adds that in front of the name.
+  const team = side => { const name = board.teams[side]; return name ? fill(t().team, { n: side === 'col' ? 1 : 2, name }) : ''; };
   const plural = n => n + ' ' + (n === 1 ? t().square : t().squares);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -59,7 +61,7 @@
     if (b.claimsOpen && b.closes) facts.push([x.closes, new Date(b.closes).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-US', { day: 'numeric', month: 'short', timeZone: 'America/New_York' }), x.closesBy]);
     $('facts').replaceChildren(...facts.map(([k, v, note]) => { const d = el('div'); d.append(el('dt', '', k), el('dd', 'value', v)); if (note) d.append(el('dd', 'note', note)); return d; }));
 
-    $('rowTeam').textContent = b.teams.row; $('colTeam').textContent = b.teams.col;
+    $('rowTeam').textContent = team('row'); $('colTeam').textContent = team('col');
     const wins = new Set(b.quarters.map(q => q.square).filter(Boolean));
     const axis = (nums, i) => el('span', 'axis' + (nums ? ' digit' : ''), nums ? nums[i] : LETTERS[i]);
     const focused = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.sq : null;
@@ -88,7 +90,7 @@
     $('quarters').replaceChildren(...b.quarters.map(q => {
       const d = el('div', q.square ? 'won' : ''); d.append(el('b', '', x.afterQ[q.label]));
       if (q.row === null) d.append(el('span', 'muted', x.noScore));
-      else d.append(el('span', '', b.teams.row + ' ' + q.row + ', ' + b.teams.col + ' ' + q.col));
+      else d.append(el('span', '', fill(t().score, { col: b.teams.col, c: q.col, row: b.teams.row, r: q.row })));
       if (q.square) d.append(el('span', '', q.winner ? x.winner + ': ' + q.winner + ' (' + q.square + '), ' + money(b.prizePerQuarter, 'USD') : x.noWinner));
       return d;
     }));

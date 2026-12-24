@@ -1,7 +1,7 @@
 window.TEXT = {
   en: {
     lead: 'Pick a square and help fund rare cancer research. Half goes to my Boston Marathon fundraiser for TargetCancer Foundation, half to the winners.',
-    loading: 'Loading the board…', passwordLabel: 'Enter the password I sent you', enter: 'See the board',
+    loading: 'Loading the board…', team: '{name}', score: '{col} {c}, {row} {r}', passwordLabel: 'Enter the password I sent you', enter: 'See the board',
     raised: 'Raised so far', of: 'of', fundLink: 'Visit my fundraiser', fundNote: 'After the game, I’ll add half of all the entry money to this fundraiser, plus any prize won by an empty square.', football: 'Make it rain footballs',
     tabBoard: 'Board', tabHow: 'How it works',
     statusOpen: 'Tap the open squares you want: {price} each, up to 10 at a time.', statusFrozen: 'Claims are closed. The numbers will be drawn soon.', statusFull: 'All squares are taken. The numbers will be drawn soon.', statusDrawn: 'The numbers are drawn. Good luck!',
@@ -23,7 +23,7 @@ window.TEXT = {
   },
   de: {
     lead: 'Such dir ein Feld aus und unterstütze die Forschung zu seltenen Krebsarten. Die Hälfte geht an meine Boston-Marathon-Spendenaktion für die TargetCancer Foundation, die andere Hälfte an die Gewinner.',
-    loading: 'Spielfeld wird geladen…', passwordLabel: 'Gib das Passwort ein, das ich dir geschickt habe', enter: 'Zum Spielfeld',
+    loading: 'Spielfeld wird geladen…', team: 'Team {n} ({name})', score: 'Team 1: {c}, Team 2: {r}', passwordLabel: 'Gib das Passwort ein, das ich dir geschickt habe', enter: 'Zum Spielfeld',
     raised: 'Bisher gesammelt', of: 'von', fundLink: 'Zur Spendenaktion', fundNote: 'Nach dem Spiel spende ich die Hälfte aller Einnahmen an diese Spendenaktion, dazu jeden Gewinn, der auf ein leeres Feld fällt.', football: 'Footballs regnen lassen',
     tabBoard: 'Spielfeld', tabHow: 'So funktioniert’s',
     statusOpen: 'Tippe auf die freien Felder, die du möchtest: {price} pro Feld, bis zu 10 auf einmal.', statusFrozen: 'Es können keine Felder mehr reserviert werden. Die Zahlen werden bald ausgelost.', statusFull: 'Alle Felder sind vergeben. Die Zahlen werden bald ausgelost.', statusDrawn: 'Die Zahlen sind ausgelost. Viel Glück!',

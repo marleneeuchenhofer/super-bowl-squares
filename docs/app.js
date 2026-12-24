@@ -53,6 +53,7 @@
     $('goal').textContent = x.of + ' ' + money(b.fundraiser.goal, 'USD');
     $('fundBar').style.width = (b.fundraiser.goal ? Math.min(100, 100 * b.fundraiser.raised / b.fundraiser.goal) : 0) + '%';
 
+    $('status').classList.toggle('hint', b.claimsOpen && b.phase !== 'drawn');
     $('status').textContent = b.phase === 'drawn' ? x.statusDrawn : b.claimsOpen ? fill(x.statusOpen, { price: money(b.prices.USD, 'USD') }) : b.taken >= 100 ? x.statusFull : x.statusFrozen;
     // Each fact: label, main value, smaller second line.
     const facts = [[x.price, money(b.prices.USD, 'USD'), x.or + ' ' + money(b.prices.EUR, 'EUR') + ' / ' + money(b.prices.CAD, 'CAD')],

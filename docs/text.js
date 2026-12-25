@@ -16,7 +16,7 @@ window.TEXT = {
     how: `<h2>How it works</h2><ol>
 <li><b>Pick your squares.</b> Each one costs {prices}. You’ll get an email explaining how to pay.</li>
 <li><b>Numbers are drawn.</b> Once claims close, each row and column gets a random digit from 0 to 9. The rows belong to one team, the columns to the other.</li>
-<li><b>Watch the score.</b> After Q1, halftime, Q3 and the final whistle, take the last digit of each team’s total score. The square where they meet this quarter.</li>
+<li><b>Watch the score.</b> After Q1, halftime, Q3 and the final whistle, take the last digit of each team’s total score. The square where they meet wins that quarter.</li>
 <li><b>Win.</b> Each of the four wins pays the same: one eighth of all the money collected, up to {max}!</li></ol>
 <p class="example"><b>Example:</b> it’s 17–14 at halftime. The square at 7 and 4 wins.</p>
 <h3>Good to know</h3><ul><li>The final score includes overtime.</li><li>Squares that stay unpaid may be released.</li><li>If squares are left over, I’ll either give everyone a free second square, or leave them empty. If an empty square wins, that prize goes to the fundraiser.</li><li>Every paid square counts as {half} towards the prizes, whichever currency you use.</li></ul>`

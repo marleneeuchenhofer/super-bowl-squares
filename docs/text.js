@@ -1,8 +1,8 @@
 window.TEXT = {
   en: {
-    lead: 'Pick a square and help fund rare cancer research - you might win big! Half goes to my Boston Marathon fundraiser for TargetCancer Foundation, half to the winners.',
+    lead: 'Pick a square and help fund rare cancer research – you might win big! Half goes to my Boston Marathon fundraiser for TargetCancer Foundation, half to the winners.',
     loading: 'Loading the board…', team: '{name}', score: '{col} {c}, {row} {r}', passwordLabel: 'Enter the password I sent you', enter: 'See the board',
-    raised: 'Total raised so far by fundraiser', of: 'of', fundLink: 'Visit my fundraiser', fundNote: 'After the game, I’ll add half of all the entry money, plus any prize won by an empty square, to this fundraiser.', football: 'Make it rain footballs',
+    raised: 'Total raised by my fundraiser so far', of: 'of', fundLink: 'Visit my fundraiser', fundNote: 'After the game, I’ll add half of all the entry money, plus any prize won by an empty square, to this fundraiser.', football: 'Make it rain footballs',
     tabBoard: 'Board', tabHow: 'How it works',
     statusOpen: 'Tap the open squares you want: {price} each, up to 10 at a time.', statusFrozen: 'Claims are closed. The numbers will be drawn soon.', statusFull: 'All squares are taken. The numbers will be drawn soon.', statusDrawn: 'The numbers are drawn. Good luck!',
     price: 'Per square', left: 'Squares left to claim', or: 'or', of100: 'of 100', prize: 'Current jackpot per quarter', upTo: 'up to {max} when full', closes: 'Claims close', closesBy: 'or as soon as it’s full',
@@ -22,12 +22,12 @@ window.TEXT = {
 <h3>Good to know</h3><ul><li>The final score includes overtime.</li><li>Squares that stay unpaid may be released.</li><li>If squares are left over, I’ll either give everyone a free second square, or leave them empty. If an empty square wins, that prize goes to the fundraiser.</li><li>Every paid square counts as {half} towards the prizes, whichever currency you use.</li></ul>`
   },
   de: {
-    lead: 'Such dir ein Feld aus und unterstütze die Forschung zu seltenen Krebsarten - vielleicht gewinnst du dabei ganz groß. Die Hälfte geht an meine Boston-Marathon-Spendenaktion für die TargetCancer Foundation, die andere Hälfte an die Gewinner.',
+    lead: 'Such dir ein Feld aus und unterstütze die Forschung zu seltenen Krebsarten – vielleicht gewinnst du dabei ganz groß. Die Hälfte geht an meine Boston-Marathon-Spendenaktion für die TargetCancer Foundation, die andere Hälfte an die Gewinner.',
     loading: 'Spielfeld wird geladen…', team: 'Team {n} ({name})', score: 'Team 1: {c}, Team 2: {r}', passwordLabel: 'Gib das Passwort ein, das ich dir geschickt habe', enter: 'Zum Spielfeld',
-    raised: 'Bisher gesammelt durch die Spendenaktion', of: 'von', fundLink: 'Zur Spendenaktion', fundNote: 'Nach dem Spiel überweise ich die Hälfte aller Einnahmen, plus jeden Gewinn, der auf ein leeres Feld fällt, an meine Spendenaktion.', football: 'Footballs regnen lassen',
+    raised: 'Bisher durch die Spendenaktion gesammelt', of: 'von', fundLink: 'Zur Spendenaktion', fundNote: 'Nach dem Spiel überweise ich die Hälfte aller Einnahmen, plus jeden Gewinn, der auf ein leeres Feld fällt, an meine Spendenaktion.', football: 'Footballs regnen lassen',
     tabBoard: 'Spielfeld', tabHow: 'So funktioniert’s',
     statusOpen: 'Tippe auf die freien Felder, die du möchtest: {price} pro Feld, bis zu 10 auf einmal.', statusFrozen: 'Es können keine Felder mehr reserviert werden. Die Zahlen werden bald ausgelost.', statusFull: 'Alle Felder sind vergeben. Die Zahlen werden bald ausgelost.', statusDrawn: 'Die Zahlen sind ausgelost. Viel Glück!',
-    price: 'Pro Feld', left: 'Freie Felder noch verfügbar', or: 'oder', of100: 'von 100', prize: 'Aktueller Jackpot pro Viertel', upTo: 'bis zu {max}, wenn alles voll ist', closes: 'Reservieren bis', closesBy: 'oder bis alles voll ist',
+    price: 'Pro Feld', left: 'Noch freie Felder', or: 'oder', of100: 'von 100', prize: 'Aktueller Jackpot pro Viertel', upTo: 'bis zu {max}, wenn alles voll ist', closes: 'Reservieren bis', closesBy: 'oder bis alles voll ist',
     open: 'Frei', reserved: 'Reserviert', paid: 'Bezahlt', clear: 'Leeren', claim: 'Reservieren', square: 'Feld', squares: 'Felder', max: 'Du kannst bis zu 10 auf einmal auswählen. Schick diese erst ab, dann kannst du weitere nehmen.',
     formTitle: 'Felder reservieren', first: 'Vorname', last: 'Nachname', email: 'E-Mail', phone: 'Telefon (freiwillig)', method: 'Wie zahlst du?', currency: 'Währung', cash: 'Bar', bank: 'Banküberweisung',
     privacy: 'Auf dem Spielfeld stehen nur dein Vorname und der erste Buchstabe deines Nachnamens. Deine Kontaktdaten sehe nur ich.', cancel: 'Abbrechen', submit: 'Reservieren für', sending: 'Wird reserviert…',

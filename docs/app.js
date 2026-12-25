@@ -97,7 +97,7 @@
     }));
 
     // Texts are ours and the values are formatted numbers, so this HTML is safe.
-    $('panel-how').innerHTML = fill(x.how, { prices: ['USD', 'EUR', 'CAD'].map(c => money(b.prices[c], c)).join(' / '), max: money(b.maxPrizePerQuarter, 'USD'), usd: money(b.prices.USD, 'USD') });
+    $('panel-how').innerHTML = fill(x.how, { prices: ['USD', 'EUR', 'CAD'].map(c => money(b.prices[c], c)).join(' / '), max: money(b.maxPrizePerQuarter, 'USD'), half: money(b.prices.USD / 2, 'USD') });
   }
 
   function renderDetail() {

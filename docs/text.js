@@ -1,11 +1,11 @@
 window.TEXT = {
   en: {
-    lead: 'Pick a square and help fund rare cancer research. Half goes to my Boston Marathon fundraiser for TargetCancer Foundation, half to the winners.',
+    lead: 'Pick a square and help fund rare cancer research - you might win big! Half goes to my Boston Marathon fundraiser for TargetCancer Foundation, half to the winners.',
     loading: 'Loading the board…', team: '{name}', score: '{col} {c}, {row} {r}', passwordLabel: 'Enter the password I sent you', enter: 'See the board',
-    raised: 'Raised so far', of: 'of', fundLink: 'Visit my fundraiser', fundNote: 'After the game, I’ll add half of all the entry money to this fundraiser, plus any prize won by an empty square.', football: 'Make it rain footballs',
+    raised: 'Raised so far', of: 'of', fundLink: 'Visit my fundraiser', fundNote: 'After the game, I’ll add half of all the entry money, plus any prize won by an empty square, to this fundraiser.', football: 'Make it rain footballs',
     tabBoard: 'Board', tabHow: 'How it works',
     statusOpen: 'Tap the open squares you want: {price} each, up to 10 at a time.', statusFrozen: 'Claims are closed. The numbers will be drawn soon.', statusFull: 'All squares are taken. The numbers will be drawn soon.', statusDrawn: 'The numbers are drawn. Good luck!',
-    price: 'Per square', left: 'Squares left', or: 'or', of100: 'of 100', prize: 'Current jackpot per quarter', upTo: 'up to {max} when full', closes: 'Claims close', closesBy: 'or as soon as it’s full',
+    price: 'Per square', left: 'Squares left to claim', or: 'or', of100: 'of 100', prize: 'Current jackpot per quarter', upTo: 'up to {max} when full', closes: 'Claims close', closesBy: 'or as soon as it’s full',
     open: 'Open', reserved: 'Reserved', paid: 'Paid', clear: 'Clear', claim: 'Claim', square: 'square', squares: 'squares', max: 'You can pick up to 10 at a time. Submit these first, then pick more.',
     formTitle: 'Claim your squares', first: 'First name', last: 'Last name', email: 'Email', phone: 'Phone (optional)', method: 'How will you pay?', currency: 'Currency', cash: 'Cash', bank: 'Bank transfer',
     privacy: 'The board shows only your first name and last initial. Only I see your contact details.', cancel: 'Cancel', submit: 'Reserve for', sending: 'Reserving…',
@@ -16,15 +16,15 @@ window.TEXT = {
     how: `<h2>How it works</h2><ol>
 <li><b>Pick your squares.</b> Each one costs {prices}. You’ll get an email explaining how to pay.</li>
 <li><b>Numbers are drawn.</b> Once claims close, each row and column gets a random digit from 0 to 9. The rows belong to one team, the columns to the other.</li>
-<li><b>Watch the score.</b> After Q1, halftime, Q3 and the final whistle, take the last digit of each team’s total score. The square where they meet wins.</li>
-<li><b>Win.</b> Each of the four wins pays the same: one eighth of all the money collected, up to {max}.</li></ol>
+<li><b>Watch the score.</b> After Q1, halftime, Q3 and the final whistle, take the last digit of each team’s total score. The square where they meet this quarter.</li>
+<li><b>Win.</b> Each of the four wins pays the same: one eighth of all the money collected, up to {max}!</li></ol>
 <p class="example"><b>Example:</b> it’s 17–14 at halftime. The square at 7 and 4 wins.</p>
-<h3>Good to know</h3><ul><li>The final score includes overtime.</li><li>Squares that stay unpaid may be released.</li><li>If squares are left over, I’ll do one of three things before the numbers are drawn: give everyone a free second square, buy the rest myself, or leave them empty. If an empty square wins, that prize goes to the fundraiser.</li><li>Every paid square counts as {usd} towards the prizes, whichever currency you use.</li></ul>`
+<h3>Good to know</h3><ul><li>The final score includes overtime.</li><li>Squares that stay unpaid may be released.</li><li>If squares are left over, I’ll either give everyone a free second square, or leave them empty. If an empty square wins, that prize goes to the fundraiser.</li><li>Every paid square counts as {half} towards the prizes, whichever currency you use.</li></ul>`
   },
   de: {
-    lead: 'Such dir ein Feld aus und unterstütze die Forschung zu seltenen Krebsarten. Die Hälfte geht an meine Boston-Marathon-Spendenaktion für die TargetCancer Foundation, die andere Hälfte an die Gewinner.',
+    lead: 'Such dir ein Feld aus und unterstütze die Forschung zu seltenen Krebsarten - vieillicht gewinnst du dabei ganz groß. Die Hälfte geht an meine Boston-Marathon-Spendenaktion für die TargetCancer Foundation, die andere Hälfte an die Gewinner.',
     loading: 'Spielfeld wird geladen…', team: 'Team {n} ({name})', score: 'Team 1: {c}, Team 2: {r}', passwordLabel: 'Gib das Passwort ein, das ich dir geschickt habe', enter: 'Zum Spielfeld',
-    raised: 'Bisher gesammelt', of: 'von', fundLink: 'Zur Spendenaktion', fundNote: 'Nach dem Spiel spende ich die Hälfte aller Einnahmen an diese Spendenaktion, dazu jeden Gewinn, der auf ein leeres Feld fällt.', football: 'Footballs regnen lassen',
+    raised: 'Bisher gesammelt', of: 'von', fundLink: 'Zur Spendenaktion', fundNote: 'Nach dem Spiel überweise ich die Hälfte aller Einnahmen, plus jeden Gewinn, der auf ein leeres Feld fällt, an meine Spendenaktion.', football: 'Footballs regnen lassen',
     tabBoard: 'Spielfeld', tabHow: 'So funktioniert’s',
     statusOpen: 'Tippe auf die freien Felder, die du möchtest: {price} pro Feld, bis zu 10 auf einmal.', statusFrozen: 'Es können keine Felder mehr reserviert werden. Die Zahlen werden bald ausgelost.', statusFull: 'Alle Felder sind vergeben. Die Zahlen werden bald ausgelost.', statusDrawn: 'Die Zahlen sind ausgelost. Viel Glück!',
     price: 'Pro Feld', left: 'Freie Felder', or: 'oder', of100: 'von 100', prize: 'Aktueller Jackpot pro Viertel', upTo: 'bis zu {max}, wenn alles voll ist', closes: 'Reservieren bis', closesBy: 'oder bis alles voll ist',
@@ -41,6 +41,6 @@ window.TEXT = {
 <li><b>Verfolge den Spielstand.</b> Nach dem 1. Viertel, zur Halbzeit, nach dem 3. Viertel und am Ende zählt die letzte Ziffer vom Gesamtstand jedes Teams. Das Feld, an dem sich beide treffen, gewinnt.</li>
 <li><b>Gewinne.</b> Alle vier Gewinne sind gleich hoch: je ein Achtel der Einnahmen, höchstens {max}.</li></ol>
 <p class="example"><b>Beispiel:</b> Zur Halbzeit steht es 17:14. Das Feld bei 7 und 4 gewinnt.</p>
-<h3>Gut zu wissen</h3><ul><li>Beim Endstand zählt die Verlängerung mit.</li><li>Unbezahlte Felder kann ich wieder freigeben.</li><li>Bleiben Felder übrig, entscheide ich mich vor der Auslosung für eine von drei Möglichkeiten: Alle bekommen ein zweites Feld gratis, ich kaufe den Rest selbst, oder die Felder bleiben leer. Gewinnt ein leeres Feld, geht der Gewinn an die Spendenaktion.</li><li>Jedes bezahlte Feld zählt mit {usd} für die Gewinne, egal in welcher Währung du zahlst.</li></ul>`
+<h3>Gut zu wissen</h3><ul><li>Beim Endstand zählt die Verlängerung mit.</li><li>Unbezahlte Felder kann ich wieder freigeben.</li><li>Bleiben Felder übrig, entscheide ich mich vor der Auslosung für eine von drei Möglichkeiten: Alle bekommen ein zweites Feld gratis, ich kaufe den Rest selbst, oder die Felder bleiben leer. Gewinnt ein leeres Feld, geht der Gewinn an die Spendenaktion.</li><li>Jedes bezahlte Feld zählt mit {half} für die Gewinne, egal in welcher Währung du zahlst.</li></ul>`
   }
 };
